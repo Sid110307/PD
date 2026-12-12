@@ -1,0 +1,32 @@
+Sl No.,Designator,Description,Qty,MPN,DNP,Footprint,Value
+1,C1,Samsung MLCC; 4.7uF; 50V; X5R; 10%; 1206; VBUS input,1,CL31A475KBHNNNE,,Capacitor_SMD:C_1206_3216Metric,4.7u
+2,"C2,C4,C7",Samsung MLCC; 1uF; 50V; X5R; 10%; 0603,3,CL10A105KB8NNNC,,Capacitor_SMD:C_0603_1608Metric,1u
+3,"C3,C8,C10,C11,C13,C14,C15",Samsung MLCC; 100nF; 50V; X7R; 10%; 0603,7,CL10B104KB8NNNC,,Capacitor_SMD:C_0603_1608Metric,0.1u
+4,"C5,C6",Samsung MLCC; 390pF; 50V; X7R; 10%; 0603; USB CC filter,2,CL10B391KB8NNNC,,Capacitor_SMD:C_0603_1608Metric,390p
+5,C9,Samsung MLCC; 2.2uF; 50V; X7R; 10%; 1206; buck input,1,CL31B225KBHNNNE,,Capacitor_SMD:C_1206_3216Metric,2.2u
+6,C12,Samsung MLCC; 22uF; 25V; X5R; 10%; 1206; 3.3 V output,1,CL31A226KAHNNNE,,Capacitor_SMD:C_1206_3216Metric,22u
+7,D3,Lite-On red status LED; 0805 (2012 metric); VDC present,1,LTST-C170KRKT,,LED_SMD:LED_0805_2012Metric,Red
+8,D5,Diodes Inc 10 V zener; 500 mW; SOD-123; PFET gate clamp,1,DDZ10C-7,,Diode_SMD:D_SOD-123,DDZ10C-7
+9,F1,Littelfuse PPTC resettable fuse; 2.6A hold; 5A trip; 24V; 2920,1,2920L260/24DR,,Fuse:Fuse_2920_7451Metric,2.6A
+10,J1,GCT USB Type-C receptacle; USB 2.0; 16 contacts; top mount horizontal,1,USB4105-GF-A,,Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal,USB_C_Receptacle_USB2.0_16P
+11,J2,Phoenix Contact MKDS 1.5/2-5.08 two-position screw terminal; pitch 5.08 mm; VDC output,1,1715721,,"TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal",MainPower
+12,J3,Sullins 1x3 male pin header; 2.54 mm; vertical; UPDI,1,PRPC003SAAN-RC,,Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical,Conn_Prog
+13,L1,Sunlord shielded power inductor; 12uH; 20%; Isat 1.8A; 6x6x2.8 mm,1,SWPA6028S120MT,,Inductor_SMD:L_6.3x6.3_H3,12u
+14,"Q1,Q2",Diodes Inc P-channel MOSFET; -30V; SOT-23; VBUS power path,2,DMP3125L-7,,Package_TO_SOT_SMD:SOT-23,DMP3125L-7
+15,"Q3,Q4,Q5",Nexperia P-channel MOSFET; -50V; 130mA; SOT-23; digit switch,3,"BSS84,215",,Package_TO_SOT_SMD:SOT-23,BSS84
+16,"R1,R10",Yageo thick-film resistor; 49.9 kOhm; 1%; 0.1W; 0603,2,RC0603FR-0749K9L,,Resistor_SMD:R_0603_1608Metric,49.9k
+17,"R2,R8,R25,R27,R29",Yageo thick-film resistor; 1 kOhm; 1%; 0.1W; 0603,5,RC0603FR-071KL,,Resistor_SMD:R_0603_1608Metric,1k
+18,"R3,R7",Yageo thick-film resistor; 2.4 kOhm; 1%; 0.1W; 0603,2,RC0603FR-072K4L,,Resistor_SMD:R_0603_1608Metric,2.4k
+19,"R4,R5,R6",Yageo thick-film resistor; 5.1 kOhm; 1%; 0.1W; 0603,3,RC0603FR-075K1L,,Resistor_SMD:R_0603_1608Metric,5.1k
+20,R9,Yageo thick-film resistor; 10 kOhm; 1%; 0.1W; 0603,1,RC0603FR-0710KL,,Resistor_SMD:R_0603_1608Metric,10k
+21,"R11,R15",Yageo thick-film resistor; 4.7 kOhm; 1%; 0.1W; 0603,2,RC0603FR-074K7L,,Resistor_SMD:R_0603_1608Metric,4.7k
+22,R12,Yageo thick-film resistor; 51 kOhm; 1%; 0.1W; 0603; buck feedback top,1,RC0603FR-0751KL,,Resistor_SMD:R_0603_1608Metric,51k
+23,R13,Yageo thick-film resistor; 22.1 kOhm; 1%; 0.1W; 0603; buck feedback bottom,1,RC0603FR-0722K1L,,Resistor_SMD:R_0603_1608Metric,22.1k
+24,R14,Yageo thick-film resistor; 47 kOhm; 1%; 0.1W; 0603; VDC sense divider top,1,RC0603FR-0747KL,,Resistor_SMD:R_0603_1608Metric,47k
+25,"R16,R17,R18,R19,R20,R21,R22,R23",Yageo thick-film resistor; 330 Ohm; 1%; 0.1W; 0603; display segment,8,RC0603FR-07330RL,,Resistor_SMD:R_0603_1608Metric,330
+26,"R24,R26,R28",Yageo thick-film resistor; 100 kOhm; 1%; 0.1W; 0603; digit gate pull-up,3,RC0603FR-07100KL,,Resistor_SMD:R_0603_1608Metric,100k
+27,SW1,NKK NR01 rotary switch; SP5T; 45 deg; nonshorting; PCB mount,1,NR01105ANG13-1A,,Button_Switch_THT:SW_NKK_NR01,NR01105ANG13-1A
+28,U1,Infineon EZ-PD BCR USB-C PD sink controller; QFN-24 4x4,1,CYPD3177-24LQXQT,,Package_DFN_QFN:QFN-24-1EP_4x4mm_P0.5mm_EP2.75x2.75mm,CYPD3177-24LQ
+29,U2,Microchip ATtiny1616 MCU; 16KB flash; VQFN-20 3x3,1,ATTINY1616-MNR,,Package_DFN_QFN:VQFN-20-1EP_3x3mm_P0.4mm_EP1.7x1.7mm,ATtiny1616-M
+30,"U3,U4,U5",Kingbright 0.39 in red 7-segment display; common anode; THT,3,SA39-11SURKWA,,Display_7Segment:Sx39-1xxxxx,SA39-11SURKWA
+31,U6,TI 4-36V 600mA synchronous buck; adjustable; SOT-23-6,1,TPS560430XDBVR,,PCM_TPS560430X3FDBVR:IC_TPS560430X3FDBVR,TPS560430XDBVR

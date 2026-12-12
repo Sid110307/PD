@@ -1,0 +1,4 @@
+.DS_Store
+
+pcb/*-backups/
+pcb/.history/
